@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3f4f6;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.description {
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.input_group {
+    margin-bottom: 20px;
+}
+
+.input_group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.input_group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdfe5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: border-color 0.2s;
+}
+
+.input_group input:focus {
+    border-color: #6c63ff;
+}
+
+.button_group {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.button_group button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.calculate_btn {
+    background-color: #6c63ff;
+    color: white;
+}
+
+.calculate_btn:hover {
+    background-color: #554ce8;
+}
+
+.reset_btn {
+    background-color: #eeeeee;
+    color: #333;
+}
+
+.reset_btn:hover {
+    background-color: #dddddd;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    background-color: #f7f7ff;
+    border-radius: 10px;
+}
+
+.result h2 {
+    font-size: 16px;
+    color: #555;
+}
+
+.bmi_value {
+    font-size: 36px;
+    font-weight: bold;
+    color: #6c63ff;
+    margin: 10px 0;
+}
+
+.bmi_status {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}
+
+@media (max-width: 480px) {
+    .calculator {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
